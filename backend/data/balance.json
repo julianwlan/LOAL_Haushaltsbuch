@@ -2,8 +2,8 @@
   "bookings": {
     "bk1": {
       "id": 1,
-      "date": "2026-12-09T09:05:00.275Z",
-      "description": "asdf",
+      "date": "2026-12-09T09:05:31.438Z",
+      "description": "wefwef",
       "amount": 23,
       "type": 0,
       "category": {
@@ -13,13 +13,35 @@
     },
     "bk2": {
       "id": 2,
-      "date": "2026-12-09T09:05:25.427Z",
-      "description": "sd",
-      "amount": 3,
-      "type": 1,
+      "date": "2026-12-09T09:05:50.998Z",
+      "description": "dsfsd",
+      "amount": 12,
+      "type": 0,
       "category": {
-        "id": 3,
-        "name": "Drink"
+        "id": 2,
+        "name": "Gift"
+      }
+    },
+    "bk3": {
+      "id": 3,
+      "date": "2026-11-25T14:18:14.530Z",
+      "description": "wdfw",
+      "amount": 322,
+      "type": 0,
+      "category": {
+        "id": 2,
+        "name": "Gift"
+      }
+    },
+    "bk4": {
+      "id": 4,
+      "date": "2026-11-25T14:18:14.679Z",
+      "description": "wdfw",
+      "amount": 322,
+      "type": 0,
+      "category": {
+        "id": 2,
+        "name": "Gift"
       }
     }
   }
