@@ -2,13 +2,13 @@
   "bookings": {
     "bk1": {
       "id": 1,
-      "date": "2026-12-09T09:05:31.438Z",
-      "description": "wefwef",
+      "date": "2026-12-09T09:23:00.099Z",
+      "description": "sd",
       "amount": 23,
-      "type": 0,
+      "type": 1,
       "category": {
-        "id": 1,
-        "name": "Job"
+        "id": 3,
+        "name": "Drink"
       }
     },
     "bk2": {
